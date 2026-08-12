@@ -1,0 +1,331 @@
+{
+  "source": "질병관리청 자료를 인용한 대한민국 정책브리핑 및 고용노동부 계열 공식 자료를 바탕으로 정리",
+  "processed_at_utc": "2026-07-19T01:47:25.844747+00:00",
+  "chunking_config": {
+    "strategy": "paragraph_first_then_sliding_window",
+    "max_chars": 400,
+    "overlap_chars": 50,
+    "rules": [
+      "원문이 이미 서술형 문장이라 데이터-투-텍스트 변환 없이 바로 청킹",
+      "문단(정의/증상/응급처치 또는 정의/수칙) 단위 분할 후 max_chars 초과 시 overlap 적용"
+    ]
+  },
+  "record_count": 9,
+  "chunk_count": 23,
+  "chunks": [
+    {
+      "chunk_id": "disease_heatstroke_chunk_0",
+      "record_id": "disease_heatstroke",
+      "chunk_index": 0,
+      "text": "정의: 열사병은 체온을 조절하는 신경계(체온조절중추)가 열 자극을 견디지 못해 그 기능을 상실하는 질환으로, 다발성 장기 손상과 높은 치사율을 보여 온열질환 중 가장 위험하다.",
+      "metadata": {
+        "guide_id": "disease_heatstroke",
+        "category": "disease_type",
+        "title": "열사병",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heatstroke_chunk_1",
+      "record_id": "disease_heatstroke",
+      "chunk_index": 1,
+      "text": "증상: 의식장애나 혼수상태 같은 중추신경 기능장애, 40도를 넘는 건조하고 뜨거운 피부(땀이 날 수도 있음), 심한 두통, 오한, 빠른 맥박과 호흡, 저혈압, 메스꺼움, 현기증이 나타날 수 있다.",
+      "metadata": {
+        "guide_id": "disease_heatstroke",
+        "category": "disease_type",
+        "title": "열사병",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heatstroke_chunk_2",
+      "record_id": "disease_heatstroke",
+      "chunk_index": 2,
+      "text": "응급처치: 발견 즉시 119에 신고하고 환자를 그늘이나 실내 등 시원한 장소로 옮긴 뒤 옷을 느슨하게 한다. 몸에 시원한 물을 적셔 부채나 선풍기로 식히고, 얼음주머니를 목, 겨드랑이, 사타구니에 대어 체온을 빨리 낮춘다. 의식이 없는 환자에게는 음료를 마시게 해서는 안 된다.",
+      "metadata": {
+        "guide_id": "disease_heatstroke",
+        "category": "disease_type",
+        "title": "열사병",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_exhaustion_chunk_0",
+      "record_id": "disease_heat_exhaustion",
+      "chunk_index": 0,
+      "text": "정의: 열탈진은 더운 환경에서 땀을 많이 흘려 몸에 수분과 염분이 적절히 공급되지 못할 때 발생한다.",
+      "metadata": {
+        "guide_id": "disease_heat_exhaustion",
+        "category": "disease_type",
+        "title": "열탈진",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_exhaustion_chunk_1",
+      "record_id": "disease_heat_exhaustion",
+      "chunk_index": 1,
+      "text": "증상: 과도한 발한, 차고 축축하며 창백한 피부, 극심한 무력감과 피로, 근육경련, 메스꺼움이나 구토, 어지럼증이 나타나며 체온은 40도를 크게 넘지 않는다.",
+      "metadata": {
+        "guide_id": "disease_heat_exhaustion",
+        "category": "disease_type",
+        "title": "열탈진",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_exhaustion_chunk_2",
+      "record_id": "disease_heat_exhaustion",
+      "chunk_index": 2,
+      "text": "응급처치: 시원한 곳으로 옮겨 휴식을 취하게 하고 물이나 이온음료로 수분을 보충한다(이온음료는 과당 섭취에 주의). 시원한 물로 샤워하는 것도 도움이 되며, 증상이 1시간 넘게 이어지면 의료기관을 방문해 수액 치료를 받아야 한다.",
+      "metadata": {
+        "guide_id": "disease_heat_exhaustion",
+        "category": "disease_type",
+        "title": "열탈진",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_cramps_chunk_0",
+      "record_id": "disease_heat_cramps",
+      "chunk_index": 0,
+      "text": "정의: 열경련은 땀으로 수분과 염분이 과도하게 빠져나가거나 체내 나트륨·칼륨·마그네슘이 부족해지면서 근육 경련이 발생하는 질환이다.",
+      "metadata": {
+        "guide_id": "disease_heat_cramps",
+        "category": "disease_type",
+        "title": "열경련",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_cramps_chunk_1",
+      "record_id": "disease_heat_cramps",
+      "chunk_index": 1,
+      "text": "증상: 종아리, 허벅지, 어깨 등 근육에 경련이 나타난다.",
+      "metadata": {
+        "guide_id": "disease_heat_cramps",
+        "category": "disease_type",
+        "title": "열경련",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_cramps_chunk_2",
+      "record_id": "disease_heat_cramps",
+      "chunk_index": 2,
+      "text": "응급처치: 시원한 곳에서 휴식하며 물이나 이온음료로 수분을 보충하고, 경련이 일어난 근육을 마사지한다. 경련이 멈춘 뒤에도 곧바로 작업에 복귀하지 말고 충분히 쉬어야 하며, 경련이 1시간 넘게 지속되거나 심장질환이 있거나 평소 저염분 식이 중이라면 응급실을 방문한다.",
+      "metadata": {
+        "guide_id": "disease_heat_cramps",
+        "category": "disease_type",
+        "title": "열경련",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_syncope_chunk_0",
+      "record_id": "disease_heat_syncope",
+      "chunk_index": 0,
+      "text": "정의: 열실신은 뇌로 가는 혈액량이 일시적으로 부족해져 의식을 잃는 것으로, 주로 앉거나 누운 자세에서 갑자기 일어날 때 발생한다.",
+      "metadata": {
+        "guide_id": "disease_heat_syncope",
+        "category": "disease_type",
+        "title": "열실신",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_syncope_chunk_1",
+      "record_id": "disease_heat_syncope",
+      "chunk_index": 1,
+      "text": "증상: 일시적인 의식 소실(실신)과 어지럼증이 나타난다.",
+      "metadata": {
+        "guide_id": "disease_heat_syncope",
+        "category": "disease_type",
+        "title": "열실신",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_syncope_chunk_2",
+      "record_id": "disease_heat_syncope",
+      "chunk_index": 2,
+      "text": "응급처치: 시원한 장소로 옮겨 평평한 곳에 눕히고 다리를 머리보다 높게 둔다. 의식이 돌아온 뒤에는 천천히 물을 마시게 한다.",
+      "metadata": {
+        "guide_id": "disease_heat_syncope",
+        "category": "disease_type",
+        "title": "열실신",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_edema_chunk_0",
+      "record_id": "disease_heat_edema",
+      "chunk_index": 0,
+      "text": "정의: 열부종은 오래 서 있거나 앉아 있을 때 체표면 혈액량은 늘고 심부 혈액량은 줄어드는 상태에서, 혈액 속 수분이 혈관 밖으로 이동하며 부종이 생기는 질환이다.",
+      "metadata": {
+        "guide_id": "disease_heat_edema",
+        "category": "disease_type",
+        "title": "열부종",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_edema_chunk_1",
+      "record_id": "disease_heat_edema",
+      "chunk_index": 1,
+      "text": "증상: 손, 발, 발목이 붓는다.",
+      "metadata": {
+        "guide_id": "disease_heat_edema",
+        "category": "disease_type",
+        "title": "열부종",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "disease_heat_edema_chunk_2",
+      "record_id": "disease_heat_edema",
+      "chunk_index": 2,
+      "text": "응급처치: 시원한 장소로 옮겨 눕히고, 부은 부위를 심장보다 높게 둔다.",
+      "metadata": {
+        "guide_id": "disease_heat_edema",
+        "category": "disease_type",
+        "title": "열부종",
+        "related_place_types": []
+      }
+    },
+    {
+      "chunk_id": "prevention_outdoor_general_chunk_0",
+      "record_id": "prevention_outdoor_general",
+      "chunk_index": 0,
+      "text": "정의: 폭염 시 실외에서 지켜야 할 온열질환 예방 3대 기본수칙은 물, 그늘, 휴식이다.",
+      "metadata": {
+        "guide_id": "prevention_outdoor_general",
+        "category": "prevention",
+        "title": "실외 활동 3대 기본수칙 (물·그늘·휴식)",
+        "related_place_types": [
+          "실외 작업장",
+          "운동장",
+          "논밭",
+          "산",
+          "강가·해변",
+          "길가",
+          "주거지 주변",
+          "기타 실외"
+        ]
+      }
+    },
+    {
+      "chunk_id": "prevention_outdoor_general_chunk_1",
+      "record_id": "prevention_outdoor_general",
+      "chunk_index": 1,
+      "text": "수칙: 갈증을 느끼기 전부터 시원한 물을 규칙적으로 자주 마신다. 체감온도가 31도 이상이면 관심 단계로 물과 그늘을 미리 준비하고, 폭염주의보(체감온도 33도 이상)에서는 매시간 10분씩, 폭염경보(체감온도 35도 이상)에서는 매시간 15분씩 그늘에서 휴식한다. 가장 무더운 낮 12시부터 오후 5시(특히 오후 2~5시) 사이에는 야외작업이나 운동을 자제하고 시원한 곳에 머무른다.",
+      "metadata": {
+        "guide_id": "prevention_outdoor_general",
+        "category": "prevention",
+        "title": "실외 활동 3대 기본수칙 (물·그늘·휴식)",
+        "related_place_types": [
+          "실외 작업장",
+          "운동장",
+          "논밭",
+          "산",
+          "강가·해변",
+          "길가",
+          "주거지 주변",
+          "기타 실외"
+        ]
+      }
+    },
+    {
+      "chunk_id": "prevention_indoor_general_chunk_0",
+      "record_id": "prevention_indoor_general",
+      "chunk_index": 0,
+      "text": "정의: 실내에서는 물, 바람, 휴식을 기본수칙으로 지켜야 한다.",
+      "metadata": {
+        "guide_id": "prevention_indoor_general",
+        "category": "prevention",
+        "title": "실내 생활 기본수칙 (물·바람·휴식)",
+        "related_place_types": [
+          "집",
+          "건물",
+          "실내 작업장",
+          "비닐하우스",
+          "기타 실내"
+        ]
+      }
+    },
+    {
+      "chunk_id": "prevention_indoor_general_chunk_1",
+      "record_id": "prevention_indoor_general",
+      "chunk_index": 1,
+      "text": "수칙: 창문을 열거나 선풍기 등으로 바람이 통하게 하고, 갈증이 없어도 물을 자주 마시며, 무더운 시간대에는 활동을 줄이고 충분히 휴식한다. 특히 냉방기기가 없는 실내(비닐하우스, 오래된 건물 등)는 실외만큼 위험할 수 있어 각별히 주의한다.",
+      "metadata": {
+        "guide_id": "prevention_indoor_general",
+        "category": "prevention",
+        "title": "실내 생활 기본수칙 (물·바람·휴식)",
+        "related_place_types": [
+          "집",
+          "건물",
+          "실내 작업장",
+          "비닐하우스",
+          "기타 실내"
+        ]
+      }
+    },
+    {
+      "chunk_id": "prevention_outdoor_workplace_chunk_0",
+      "record_id": "prevention_outdoor_workplace",
+      "chunk_index": 0,
+      "text": "정의: 옥외 작업장에서는 사업주와 근로자가 함께 폭염 대응 행동요령을 지켜야 한다.",
+      "metadata": {
+        "guide_id": "prevention_outdoor_workplace",
+        "category": "prevention",
+        "title": "옥외 근로자 폭염 대응 행동요령",
+        "related_place_types": [
+          "실외 작업장"
+        ]
+      }
+    },
+    {
+      "chunk_id": "prevention_outdoor_workplace_chunk_1",
+      "record_id": "prevention_outdoor_workplace",
+      "chunk_index": 1,
+      "text": "수칙: 작업자에게 시원하고 깨끗한 물을 충분히 제공하고 갈증을 느끼기 전에 마시도록 독려한다. 체감온도 31도 이상이면 물과 그늘을 준비하고, 33도 이상(폭염주의보)에서는 매시간 10분, 35도 이상(폭염경보)에서는 매시간 15분씩 그늘에서 휴식하게 한다. 무더위가 절정인 오후 2~5시에는 옥외작업을 단축하거나 중지하는 것이 권장된다.",
+      "metadata": {
+        "guide_id": "prevention_outdoor_workplace",
+        "category": "prevention",
+        "title": "옥외 근로자 폭염 대응 행동요령",
+        "related_place_types": [
+          "실외 작업장"
+        ]
+      }
+    },
+    {
+      "chunk_id": "prevention_farmland_chunk_0",
+      "record_id": "prevention_farmland",
+      "chunk_index": 0,
+      "text": "정의: 논밭 등에서 농작업을 할 때도 별도의 폭염 대응 행동요령을 따라야 한다.",
+      "metadata": {
+        "guide_id": "prevention_farmland",
+        "category": "prevention",
+        "title": "농작업(논밭) 폭염 대응 행동요령",
+        "related_place_types": [
+          "논밭"
+        ]
+      }
+    },
+    {
+      "chunk_id": "prevention_farmland_chunk_1",
+      "record_id": "prevention_farmland",
+      "chunk_index": 1,
+      "text": "수칙: 갈증이 없어도 15~20분마다 시원한 물을 마신다. 체감온도가 33도 이상인 폭염경보 상황에서는 2시간마다 20분 이상 휴식하고, 체감온도가 35도 이상으로 오르면 작업을 멈추고 쉰다.",
+      "metadata": {
+        "guide_id": "prevention_farmland",
+        "category": "prevention",
+        "title": "농작업(논밭) 폭염 대응 행동요령",
+        "related_place_types": [
+          "논밭"
+        ]
+      }
+    }
+  ]
+}

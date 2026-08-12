@@ -1,0 +1,4753 @@
+{
+  "source": "http://apis.data.go.kr/1741000/HeatWaveCasualtiesRegion/getHeatWaveCasualtiesRegionList",
+  "processed_at_utc": "2026-07-19T01:47:23.605610+00:00",
+  "chunking_config": {
+    "strategy": "paragraph_first_then_sliding_window",
+    "max_chars": 400,
+    "overlap_chars": 50,
+    "rules": [
+      "숫자 통계 필드를 장소 단위 문장(총괄 1 + 실외 8 + 실내 5)으로 변환",
+      "연속 공백/줄바꿈 정규화",
+      "문장 단위 분할 후 max_chars 초과 시 overlap 적용",
+      "(연도, 지역) 기준 중복 레코드 제거"
+    ]
+  },
+  "record_count": 18,
+  "chunk_count": 252,
+  "chunks": [
+    {
+      "chunk_id": "2023_전국_chunk_0",
+      "record_id": "2023_전국",
+      "chunk_index": 0,
+      "text": "2023년 전국 온열질환자는 총 2818명 발생했다. 이 중 실외에서 2243명, 실내에서 575명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_1",
+      "record_id": "2023_전국",
+      "chunk_index": 1,
+      "text": "2023년 전국 실외 실외 작업장에서 온열질환자 913명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 913
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_2",
+      "record_id": "2023_전국",
+      "chunk_index": 2,
+      "text": "2023년 전국 실외 운동장에서 온열질환자 171명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 171
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_3",
+      "record_id": "2023_전국",
+      "chunk_index": 3,
+      "text": "2023년 전국 실외 논밭에서 온열질환자 395명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 395
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_4",
+      "record_id": "2023_전국",
+      "chunk_index": 4,
+      "text": "2023년 전국 실외 산에서 온열질환자 72명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 72
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_5",
+      "record_id": "2023_전국",
+      "chunk_index": 5,
+      "text": "2023년 전국 실외 강가·해변에서 온열질환자 32명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 32
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_6",
+      "record_id": "2023_전국",
+      "chunk_index": 6,
+      "text": "2023년 전국 실외 길가에서 온열질환자 286명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 286
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_7",
+      "record_id": "2023_전국",
+      "chunk_index": 7,
+      "text": "2023년 전국 실외 주거지 주변에서 온열질환자 105명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 105
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_8",
+      "record_id": "2023_전국",
+      "chunk_index": 8,
+      "text": "2023년 전국 실외 기타 실외에서 온열질환자 269명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 269
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_9",
+      "record_id": "2023_전국",
+      "chunk_index": 9,
+      "text": "2023년 전국 실내 집에서 온열질환자 171명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 171
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_10",
+      "record_id": "2023_전국",
+      "chunk_index": 10,
+      "text": "2023년 전국 실내 건물에서 온열질환자 72명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 72
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_11",
+      "record_id": "2023_전국",
+      "chunk_index": 11,
+      "text": "2023년 전국 실내 실내 작업장에서 온열질환자 197명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 197
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_12",
+      "record_id": "2023_전국",
+      "chunk_index": 12,
+      "text": "2023년 전국 실내 비닐하우스에서 온열질환자 48명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 48
+      }
+    },
+    {
+      "chunk_id": "2023_전국_chunk_13",
+      "record_id": "2023_전국",
+      "chunk_index": 13,
+      "text": "2023년 전국 실내 기타 실내에서 온열질환자 87명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전국",
+        "year": "2023",
+        "region": "전국",
+        "is_national_total": true,
+        "total": 2818,
+        "outdoor_total": 2243,
+        "indoor_total": 575,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 87
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_0",
+      "record_id": "2023_서울",
+      "chunk_index": 0,
+      "text": "2023년 서울 지역 온열질환자는 총 201명 발생했다. 이 중 실외에서 157명, 실내에서 44명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_1",
+      "record_id": "2023_서울",
+      "chunk_index": 1,
+      "text": "2023년 서울 지역 실외 실외 작업장에서 온열질환자 38명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 38
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_2",
+      "record_id": "2023_서울",
+      "chunk_index": 2,
+      "text": "2023년 서울 지역 실외 운동장에서 온열질환자 18명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 18
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_3",
+      "record_id": "2023_서울",
+      "chunk_index": 3,
+      "text": "2023년 서울 지역 실외 논밭에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_4",
+      "record_id": "2023_서울",
+      "chunk_index": 4,
+      "text": "2023년 서울 지역 실외 산에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_5",
+      "record_id": "2023_서울",
+      "chunk_index": 5,
+      "text": "2023년 서울 지역 실외 강가·해변에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_6",
+      "record_id": "2023_서울",
+      "chunk_index": 6,
+      "text": "2023년 서울 지역 실외 길가에서 온열질환자 57명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 57
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_7",
+      "record_id": "2023_서울",
+      "chunk_index": 7,
+      "text": "2023년 서울 지역 실외 주거지 주변에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_8",
+      "record_id": "2023_서울",
+      "chunk_index": 8,
+      "text": "2023년 서울 지역 실외 기타 실외에서 온열질환자 23명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 23
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_9",
+      "record_id": "2023_서울",
+      "chunk_index": 9,
+      "text": "2023년 서울 지역 실내 집에서 온열질환자 27명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 27
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_10",
+      "record_id": "2023_서울",
+      "chunk_index": 10,
+      "text": "2023년 서울 지역 실내 건물에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_11",
+      "record_id": "2023_서울",
+      "chunk_index": 11,
+      "text": "2023년 서울 지역 실내 실내 작업장에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_12",
+      "record_id": "2023_서울",
+      "chunk_index": 12,
+      "text": "2023년 서울 지역 실내 비닐하우스에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_서울_chunk_13",
+      "record_id": "2023_서울",
+      "chunk_index": 13,
+      "text": "2023년 서울 지역 실내 기타 실내에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_서울",
+        "year": "2023",
+        "region": "서울",
+        "is_national_total": false,
+        "total": 201,
+        "outdoor_total": 157,
+        "indoor_total": 44,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_0",
+      "record_id": "2023_부산",
+      "chunk_index": 0,
+      "text": "2023년 부산 지역 온열질환자는 총 94명 발생했다. 이 중 실외에서 74명, 실내에서 20명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_1",
+      "record_id": "2023_부산",
+      "chunk_index": 1,
+      "text": "2023년 부산 지역 실외 실외 작업장에서 온열질환자 32명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 32
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_2",
+      "record_id": "2023_부산",
+      "chunk_index": 2,
+      "text": "2023년 부산 지역 실외 운동장에서 온열질환자 10명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 10
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_3",
+      "record_id": "2023_부산",
+      "chunk_index": 3,
+      "text": "2023년 부산 지역 실외 논밭에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_4",
+      "record_id": "2023_부산",
+      "chunk_index": 4,
+      "text": "2023년 부산 지역 실외 산에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_5",
+      "record_id": "2023_부산",
+      "chunk_index": 5,
+      "text": "2023년 부산 지역 실외 강가·해변에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_6",
+      "record_id": "2023_부산",
+      "chunk_index": 6,
+      "text": "2023년 부산 지역 실외 길가에서 온열질환자 16명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 16
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_7",
+      "record_id": "2023_부산",
+      "chunk_index": 7,
+      "text": "2023년 부산 지역 실외 주거지 주변에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_8",
+      "record_id": "2023_부산",
+      "chunk_index": 8,
+      "text": "2023년 부산 지역 실외 기타 실외에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_9",
+      "record_id": "2023_부산",
+      "chunk_index": 9,
+      "text": "2023년 부산 지역 실내 집에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_10",
+      "record_id": "2023_부산",
+      "chunk_index": 10,
+      "text": "2023년 부산 지역 실내 건물에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_11",
+      "record_id": "2023_부산",
+      "chunk_index": 11,
+      "text": "2023년 부산 지역 실내 실내 작업장에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_12",
+      "record_id": "2023_부산",
+      "chunk_index": 12,
+      "text": "2023년 부산 지역 실내 비닐하우스에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_부산_chunk_13",
+      "record_id": "2023_부산",
+      "chunk_index": 13,
+      "text": "2023년 부산 지역 실내 기타 실내에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_부산",
+        "year": "2023",
+        "region": "부산",
+        "is_national_total": false,
+        "total": 94,
+        "outdoor_total": 74,
+        "indoor_total": 20,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_0",
+      "record_id": "2023_대구",
+      "chunk_index": 0,
+      "text": "2023년 대구 지역 온열질환자는 총 59명 발생했다. 이 중 실외에서 48명, 실내에서 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_1",
+      "record_id": "2023_대구",
+      "chunk_index": 1,
+      "text": "2023년 대구 지역 실외 실외 작업장에서 온열질환자 14명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 14
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_2",
+      "record_id": "2023_대구",
+      "chunk_index": 2,
+      "text": "2023년 대구 지역 실외 운동장에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_3",
+      "record_id": "2023_대구",
+      "chunk_index": 3,
+      "text": "2023년 대구 지역 실외 논밭에서 온열질환자 7명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 7
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_4",
+      "record_id": "2023_대구",
+      "chunk_index": 4,
+      "text": "2023년 대구 지역 실외 산에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_5",
+      "record_id": "2023_대구",
+      "chunk_index": 5,
+      "text": "2023년 대구 지역 실외 강가·해변에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_6",
+      "record_id": "2023_대구",
+      "chunk_index": 6,
+      "text": "2023년 대구 지역 실외 길가에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_7",
+      "record_id": "2023_대구",
+      "chunk_index": 7,
+      "text": "2023년 대구 지역 실외 주거지 주변에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_8",
+      "record_id": "2023_대구",
+      "chunk_index": 8,
+      "text": "2023년 대구 지역 실외 기타 실외에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_9",
+      "record_id": "2023_대구",
+      "chunk_index": 9,
+      "text": "2023년 대구 지역 실내 집에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_10",
+      "record_id": "2023_대구",
+      "chunk_index": 10,
+      "text": "2023년 대구 지역 실내 건물에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_11",
+      "record_id": "2023_대구",
+      "chunk_index": 11,
+      "text": "2023년 대구 지역 실내 실내 작업장에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_12",
+      "record_id": "2023_대구",
+      "chunk_index": 12,
+      "text": "2023년 대구 지역 실내 비닐하우스에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_대구_chunk_13",
+      "record_id": "2023_대구",
+      "chunk_index": 13,
+      "text": "2023년 대구 지역 실내 기타 실내에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대구",
+        "year": "2023",
+        "region": "대구",
+        "is_national_total": false,
+        "total": 59,
+        "outdoor_total": 48,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_0",
+      "record_id": "2023_인천",
+      "chunk_index": 0,
+      "text": "2023년 인천 지역 온열질환자는 총 113명 발생했다. 이 중 실외에서 82명, 실내에서 31명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_1",
+      "record_id": "2023_인천",
+      "chunk_index": 1,
+      "text": "2023년 인천 지역 실외 실외 작업장에서 온열질환자 43명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 43
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_2",
+      "record_id": "2023_인천",
+      "chunk_index": 2,
+      "text": "2023년 인천 지역 실외 운동장에서 온열질환자 7명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 7
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_3",
+      "record_id": "2023_인천",
+      "chunk_index": 3,
+      "text": "2023년 인천 지역 실외 논밭에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_4",
+      "record_id": "2023_인천",
+      "chunk_index": 4,
+      "text": "2023년 인천 지역 실외 산에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_5",
+      "record_id": "2023_인천",
+      "chunk_index": 5,
+      "text": "2023년 인천 지역 실외 강가·해변에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_6",
+      "record_id": "2023_인천",
+      "chunk_index": 6,
+      "text": "2023년 인천 지역 실외 길가에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_7",
+      "record_id": "2023_인천",
+      "chunk_index": 7,
+      "text": "2023년 인천 지역 실외 주거지 주변에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_8",
+      "record_id": "2023_인천",
+      "chunk_index": 8,
+      "text": "2023년 인천 지역 실외 기타 실외에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_9",
+      "record_id": "2023_인천",
+      "chunk_index": 9,
+      "text": "2023년 인천 지역 실내 집에서 온열질환자 13명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 13
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_10",
+      "record_id": "2023_인천",
+      "chunk_index": 10,
+      "text": "2023년 인천 지역 실내 건물에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_11",
+      "record_id": "2023_인천",
+      "chunk_index": 11,
+      "text": "2023년 인천 지역 실내 실내 작업장에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_12",
+      "record_id": "2023_인천",
+      "chunk_index": 12,
+      "text": "2023년 인천 지역 실내 비닐하우스에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_인천_chunk_13",
+      "record_id": "2023_인천",
+      "chunk_index": 13,
+      "text": "2023년 인천 지역 실내 기타 실내에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_인천",
+        "year": "2023",
+        "region": "인천",
+        "is_national_total": false,
+        "total": 113,
+        "outdoor_total": 82,
+        "indoor_total": 31,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_0",
+      "record_id": "2023_광주",
+      "chunk_index": 0,
+      "text": "2023년 광주 지역 온열질환자는 총 64명 발생했다. 이 중 실외에서 50명, 실내에서 14명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_1",
+      "record_id": "2023_광주",
+      "chunk_index": 1,
+      "text": "2023년 광주 지역 실외 실외 작업장에서 온열질환자 31명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 31
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_2",
+      "record_id": "2023_광주",
+      "chunk_index": 2,
+      "text": "2023년 광주 지역 실외 운동장에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_3",
+      "record_id": "2023_광주",
+      "chunk_index": 3,
+      "text": "2023년 광주 지역 실외 논밭에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_4",
+      "record_id": "2023_광주",
+      "chunk_index": 4,
+      "text": "2023년 광주 지역 실외 산에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_5",
+      "record_id": "2023_광주",
+      "chunk_index": 5,
+      "text": "2023년 광주 지역 실외 강가·해변에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_6",
+      "record_id": "2023_광주",
+      "chunk_index": 6,
+      "text": "2023년 광주 지역 실외 길가에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_7",
+      "record_id": "2023_광주",
+      "chunk_index": 7,
+      "text": "2023년 광주 지역 실외 주거지 주변에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_8",
+      "record_id": "2023_광주",
+      "chunk_index": 8,
+      "text": "2023년 광주 지역 실외 기타 실외에서 온열질환자 8명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 8
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_9",
+      "record_id": "2023_광주",
+      "chunk_index": 9,
+      "text": "2023년 광주 지역 실내 집에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_10",
+      "record_id": "2023_광주",
+      "chunk_index": 10,
+      "text": "2023년 광주 지역 실내 건물에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_11",
+      "record_id": "2023_광주",
+      "chunk_index": 11,
+      "text": "2023년 광주 지역 실내 실내 작업장에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_12",
+      "record_id": "2023_광주",
+      "chunk_index": 12,
+      "text": "2023년 광주 지역 실내 비닐하우스에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_광주_chunk_13",
+      "record_id": "2023_광주",
+      "chunk_index": 13,
+      "text": "2023년 광주 지역 실내 기타 실내에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_광주",
+        "year": "2023",
+        "region": "광주",
+        "is_national_total": false,
+        "total": 64,
+        "outdoor_total": 50,
+        "indoor_total": 14,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_0",
+      "record_id": "2023_대전",
+      "chunk_index": 0,
+      "text": "2023년 대전 지역 온열질환자는 총 41명 발생했다. 이 중 실외에서 30명, 실내에서 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_1",
+      "record_id": "2023_대전",
+      "chunk_index": 1,
+      "text": "2023년 대전 지역 실외 실외 작업장에서 온열질환자 14명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 14
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_2",
+      "record_id": "2023_대전",
+      "chunk_index": 2,
+      "text": "2023년 대전 지역 실외 운동장에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_3",
+      "record_id": "2023_대전",
+      "chunk_index": 3,
+      "text": "2023년 대전 지역 실외 논밭에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_4",
+      "record_id": "2023_대전",
+      "chunk_index": 4,
+      "text": "2023년 대전 지역 실외 산에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_5",
+      "record_id": "2023_대전",
+      "chunk_index": 5,
+      "text": "2023년 대전 지역 실외 강가·해변에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_6",
+      "record_id": "2023_대전",
+      "chunk_index": 6,
+      "text": "2023년 대전 지역 실외 길가에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_7",
+      "record_id": "2023_대전",
+      "chunk_index": 7,
+      "text": "2023년 대전 지역 실외 주거지 주변에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_8",
+      "record_id": "2023_대전",
+      "chunk_index": 8,
+      "text": "2023년 대전 지역 실외 기타 실외에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_9",
+      "record_id": "2023_대전",
+      "chunk_index": 9,
+      "text": "2023년 대전 지역 실내 집에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_10",
+      "record_id": "2023_대전",
+      "chunk_index": 10,
+      "text": "2023년 대전 지역 실내 건물에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_11",
+      "record_id": "2023_대전",
+      "chunk_index": 11,
+      "text": "2023년 대전 지역 실내 실내 작업장에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_12",
+      "record_id": "2023_대전",
+      "chunk_index": 12,
+      "text": "2023년 대전 지역 실내 비닐하우스에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_대전_chunk_13",
+      "record_id": "2023_대전",
+      "chunk_index": 13,
+      "text": "2023년 대전 지역 실내 기타 실내에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_대전",
+        "year": "2023",
+        "region": "대전",
+        "is_national_total": false,
+        "total": 41,
+        "outdoor_total": 30,
+        "indoor_total": 11,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_0",
+      "record_id": "2023_울산",
+      "chunk_index": 0,
+      "text": "2023년 울산 지역 온열질환자는 총 68명 발생했다. 이 중 실외에서 56명, 실내에서 12명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_1",
+      "record_id": "2023_울산",
+      "chunk_index": 1,
+      "text": "2023년 울산 지역 실외 실외 작업장에서 온열질환자 35명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 35
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_2",
+      "record_id": "2023_울산",
+      "chunk_index": 2,
+      "text": "2023년 울산 지역 실외 운동장에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_3",
+      "record_id": "2023_울산",
+      "chunk_index": 3,
+      "text": "2023년 울산 지역 실외 논밭에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_4",
+      "record_id": "2023_울산",
+      "chunk_index": 4,
+      "text": "2023년 울산 지역 실외 산에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_5",
+      "record_id": "2023_울산",
+      "chunk_index": 5,
+      "text": "2023년 울산 지역 실외 강가·해변에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_6",
+      "record_id": "2023_울산",
+      "chunk_index": 6,
+      "text": "2023년 울산 지역 실외 길가에서 온열질환자 7명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 7
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_7",
+      "record_id": "2023_울산",
+      "chunk_index": 7,
+      "text": "2023년 울산 지역 실외 주거지 주변에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_8",
+      "record_id": "2023_울산",
+      "chunk_index": 8,
+      "text": "2023년 울산 지역 실외 기타 실외에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_9",
+      "record_id": "2023_울산",
+      "chunk_index": 9,
+      "text": "2023년 울산 지역 실내 집에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_10",
+      "record_id": "2023_울산",
+      "chunk_index": 10,
+      "text": "2023년 울산 지역 실내 건물에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_11",
+      "record_id": "2023_울산",
+      "chunk_index": 11,
+      "text": "2023년 울산 지역 실내 실내 작업장에서 온열질환자 10명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 10
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_12",
+      "record_id": "2023_울산",
+      "chunk_index": 12,
+      "text": "2023년 울산 지역 실내 비닐하우스에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_울산_chunk_13",
+      "record_id": "2023_울산",
+      "chunk_index": 13,
+      "text": "2023년 울산 지역 실내 기타 실내에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_울산",
+        "year": "2023",
+        "region": "울산",
+        "is_national_total": false,
+        "total": 68,
+        "outdoor_total": 56,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_0",
+      "record_id": "2023_세종",
+      "chunk_index": 0,
+      "text": "2023년 세종 지역 온열질환자는 총 27명 발생했다. 이 중 실외에서 25명, 실내에서 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_1",
+      "record_id": "2023_세종",
+      "chunk_index": 1,
+      "text": "2023년 세종 지역 실외 실외 작업장에서 온열질환자 14명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 14
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_2",
+      "record_id": "2023_세종",
+      "chunk_index": 2,
+      "text": "2023년 세종 지역 실외 운동장에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_3",
+      "record_id": "2023_세종",
+      "chunk_index": 3,
+      "text": "2023년 세종 지역 실외 논밭에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_4",
+      "record_id": "2023_세종",
+      "chunk_index": 4,
+      "text": "2023년 세종 지역 실외 산에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_5",
+      "record_id": "2023_세종",
+      "chunk_index": 5,
+      "text": "2023년 세종 지역 실외 강가·해변에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_6",
+      "record_id": "2023_세종",
+      "chunk_index": 6,
+      "text": "2023년 세종 지역 실외 길가에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_7",
+      "record_id": "2023_세종",
+      "chunk_index": 7,
+      "text": "2023년 세종 지역 실외 주거지 주변에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_8",
+      "record_id": "2023_세종",
+      "chunk_index": 8,
+      "text": "2023년 세종 지역 실외 기타 실외에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_9",
+      "record_id": "2023_세종",
+      "chunk_index": 9,
+      "text": "2023년 세종 지역 실내 집에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_10",
+      "record_id": "2023_세종",
+      "chunk_index": 10,
+      "text": "2023년 세종 지역 실내 건물에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_11",
+      "record_id": "2023_세종",
+      "chunk_index": 11,
+      "text": "2023년 세종 지역 실내 실내 작업장에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_12",
+      "record_id": "2023_세종",
+      "chunk_index": 12,
+      "text": "2023년 세종 지역 실내 비닐하우스에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_세종_chunk_13",
+      "record_id": "2023_세종",
+      "chunk_index": 13,
+      "text": "2023년 세종 지역 실내 기타 실내에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_세종",
+        "year": "2023",
+        "region": "세종",
+        "is_national_total": false,
+        "total": 27,
+        "outdoor_total": 25,
+        "indoor_total": 2,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_0",
+      "record_id": "2023_경기",
+      "chunk_index": 0,
+      "text": "2023년 경기 지역 온열질환자는 총 683명 발생했다. 이 중 실외에서 528명, 실내에서 155명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_1",
+      "record_id": "2023_경기",
+      "chunk_index": 1,
+      "text": "2023년 경기 지역 실외 실외 작업장에서 온열질환자 253명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 253
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_2",
+      "record_id": "2023_경기",
+      "chunk_index": 2,
+      "text": "2023년 경기 지역 실외 운동장에서 온열질환자 51명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 51
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_3",
+      "record_id": "2023_경기",
+      "chunk_index": 3,
+      "text": "2023년 경기 지역 실외 논밭에서 온열질환자 60명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 60
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_4",
+      "record_id": "2023_경기",
+      "chunk_index": 4,
+      "text": "2023년 경기 지역 실외 산에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_5",
+      "record_id": "2023_경기",
+      "chunk_index": 5,
+      "text": "2023년 경기 지역 실외 강가·해변에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_6",
+      "record_id": "2023_경기",
+      "chunk_index": 6,
+      "text": "2023년 경기 지역 실외 길가에서 온열질환자 62명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 62
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_7",
+      "record_id": "2023_경기",
+      "chunk_index": 7,
+      "text": "2023년 경기 지역 실외 주거지 주변에서 온열질환자 21명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 21
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_8",
+      "record_id": "2023_경기",
+      "chunk_index": 8,
+      "text": "2023년 경기 지역 실외 기타 실외에서 온열질환자 66명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 66
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_9",
+      "record_id": "2023_경기",
+      "chunk_index": 9,
+      "text": "2023년 경기 지역 실내 집에서 온열질환자 41명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 41
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_10",
+      "record_id": "2023_경기",
+      "chunk_index": 10,
+      "text": "2023년 경기 지역 실내 건물에서 온열질환자 18명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 18
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_11",
+      "record_id": "2023_경기",
+      "chunk_index": 11,
+      "text": "2023년 경기 지역 실내 실내 작업장에서 온열질환자 65명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 65
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_12",
+      "record_id": "2023_경기",
+      "chunk_index": 12,
+      "text": "2023년 경기 지역 실내 비닐하우스에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_경기_chunk_13",
+      "record_id": "2023_경기",
+      "chunk_index": 13,
+      "text": "2023년 경기 지역 실내 기타 실내에서 온열질환자 25명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경기",
+        "year": "2023",
+        "region": "경기",
+        "is_national_total": false,
+        "total": 683,
+        "outdoor_total": 528,
+        "indoor_total": 155,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 25
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_0",
+      "record_id": "2023_강원",
+      "chunk_index": 0,
+      "text": "2023년 강원 지역 온열질환자는 총 104명 발생했다. 이 중 실외에서 92명, 실내에서 12명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_1",
+      "record_id": "2023_강원",
+      "chunk_index": 1,
+      "text": "2023년 강원 지역 실외 실외 작업장에서 온열질환자 34명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 34
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_2",
+      "record_id": "2023_강원",
+      "chunk_index": 2,
+      "text": "2023년 강원 지역 실외 운동장에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_3",
+      "record_id": "2023_강원",
+      "chunk_index": 3,
+      "text": "2023년 강원 지역 실외 논밭에서 온열질환자 17명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 17
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_4",
+      "record_id": "2023_강원",
+      "chunk_index": 4,
+      "text": "2023년 강원 지역 실외 산에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_5",
+      "record_id": "2023_강원",
+      "chunk_index": 5,
+      "text": "2023년 강원 지역 실외 강가·해변에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_6",
+      "record_id": "2023_강원",
+      "chunk_index": 6,
+      "text": "2023년 강원 지역 실외 길가에서 온열질환자 12명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 12
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_7",
+      "record_id": "2023_강원",
+      "chunk_index": 7,
+      "text": "2023년 강원 지역 실외 주거지 주변에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_8",
+      "record_id": "2023_강원",
+      "chunk_index": 8,
+      "text": "2023년 강원 지역 실외 기타 실외에서 온열질환자 12명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 12
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_9",
+      "record_id": "2023_강원",
+      "chunk_index": 9,
+      "text": "2023년 강원 지역 실내 집에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_10",
+      "record_id": "2023_강원",
+      "chunk_index": 10,
+      "text": "2023년 강원 지역 실내 건물에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_11",
+      "record_id": "2023_강원",
+      "chunk_index": 11,
+      "text": "2023년 강원 지역 실내 실내 작업장에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_12",
+      "record_id": "2023_강원",
+      "chunk_index": 12,
+      "text": "2023년 강원 지역 실내 비닐하우스에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_강원_chunk_13",
+      "record_id": "2023_강원",
+      "chunk_index": 13,
+      "text": "2023년 강원 지역 실내 기타 실내에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_강원",
+        "year": "2023",
+        "region": "강원",
+        "is_national_total": false,
+        "total": 104,
+        "outdoor_total": 92,
+        "indoor_total": 12,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_0",
+      "record_id": "2023_충북",
+      "chunk_index": 0,
+      "text": "2023년 충북 지역 온열질환자는 총 151명 발생했다. 이 중 실외에서 130명, 실내에서 21명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_1",
+      "record_id": "2023_충북",
+      "chunk_index": 1,
+      "text": "2023년 충북 지역 실외 실외 작업장에서 온열질환자 54명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 54
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_2",
+      "record_id": "2023_충북",
+      "chunk_index": 2,
+      "text": "2023년 충북 지역 실외 운동장에서 온열질환자 10명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 10
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_3",
+      "record_id": "2023_충북",
+      "chunk_index": 3,
+      "text": "2023년 충북 지역 실외 논밭에서 온열질환자 32명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 32
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_4",
+      "record_id": "2023_충북",
+      "chunk_index": 4,
+      "text": "2023년 충북 지역 실외 산에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_5",
+      "record_id": "2023_충북",
+      "chunk_index": 5,
+      "text": "2023년 충북 지역 실외 강가·해변에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_6",
+      "record_id": "2023_충북",
+      "chunk_index": 6,
+      "text": "2023년 충북 지역 실외 길가에서 온열질환자 8명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 8
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_7",
+      "record_id": "2023_충북",
+      "chunk_index": 7,
+      "text": "2023년 충북 지역 실외 주거지 주변에서 온열질환자 8명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 8
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_8",
+      "record_id": "2023_충북",
+      "chunk_index": 8,
+      "text": "2023년 충북 지역 실외 기타 실외에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_9",
+      "record_id": "2023_충북",
+      "chunk_index": 9,
+      "text": "2023년 충북 지역 실내 집에서 온열질환자 12명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 12
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_10",
+      "record_id": "2023_충북",
+      "chunk_index": 10,
+      "text": "2023년 충북 지역 실내 건물에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_11",
+      "record_id": "2023_충북",
+      "chunk_index": 11,
+      "text": "2023년 충북 지역 실내 실내 작업장에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_12",
+      "record_id": "2023_충북",
+      "chunk_index": 12,
+      "text": "2023년 충북 지역 실내 비닐하우스에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_충북_chunk_13",
+      "record_id": "2023_충북",
+      "chunk_index": 13,
+      "text": "2023년 충북 지역 실내 기타 실내에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충북",
+        "year": "2023",
+        "region": "충북",
+        "is_national_total": false,
+        "total": 151,
+        "outdoor_total": 130,
+        "indoor_total": 21,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_0",
+      "record_id": "2023_충남",
+      "chunk_index": 0,
+      "text": "2023년 충남 지역 온열질환자는 총 205명 발생했다. 이 중 실외에서 160명, 실내에서 45명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_1",
+      "record_id": "2023_충남",
+      "chunk_index": 1,
+      "text": "2023년 충남 지역 실외 실외 작업장에서 온열질환자 47명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 47
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_2",
+      "record_id": "2023_충남",
+      "chunk_index": 2,
+      "text": "2023년 충남 지역 실외 운동장에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_3",
+      "record_id": "2023_충남",
+      "chunk_index": 3,
+      "text": "2023년 충남 지역 실외 논밭에서 온열질환자 51명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 51
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_4",
+      "record_id": "2023_충남",
+      "chunk_index": 4,
+      "text": "2023년 충남 지역 실외 산에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_5",
+      "record_id": "2023_충남",
+      "chunk_index": 5,
+      "text": "2023년 충남 지역 실외 강가·해변에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_6",
+      "record_id": "2023_충남",
+      "chunk_index": 6,
+      "text": "2023년 충남 지역 실외 길가에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_7",
+      "record_id": "2023_충남",
+      "chunk_index": 7,
+      "text": "2023년 충남 지역 실외 주거지 주변에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_8",
+      "record_id": "2023_충남",
+      "chunk_index": 8,
+      "text": "2023년 충남 지역 실외 기타 실외에서 온열질환자 29명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 29
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_9",
+      "record_id": "2023_충남",
+      "chunk_index": 9,
+      "text": "2023년 충남 지역 실내 집에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_10",
+      "record_id": "2023_충남",
+      "chunk_index": 10,
+      "text": "2023년 충남 지역 실내 건물에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_11",
+      "record_id": "2023_충남",
+      "chunk_index": 11,
+      "text": "2023년 충남 지역 실내 실내 작업장에서 온열질환자 17명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 17
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_12",
+      "record_id": "2023_충남",
+      "chunk_index": 12,
+      "text": "2023년 충남 지역 실내 비닐하우스에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_충남_chunk_13",
+      "record_id": "2023_충남",
+      "chunk_index": 13,
+      "text": "2023년 충남 지역 실내 기타 실내에서 온열질환자 7명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_충남",
+        "year": "2023",
+        "region": "충남",
+        "is_national_total": false,
+        "total": 205,
+        "outdoor_total": 160,
+        "indoor_total": 45,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 7
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_0",
+      "record_id": "2023_전북",
+      "chunk_index": 0,
+      "text": "2023년 전북 지역 온열질환자는 총 207명 발생했다. 이 중 실외에서 170명, 실내에서 37명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_1",
+      "record_id": "2023_전북",
+      "chunk_index": 1,
+      "text": "2023년 전북 지역 실외 실외 작업장에서 온열질환자 41명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 41
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_2",
+      "record_id": "2023_전북",
+      "chunk_index": 2,
+      "text": "2023년 전북 지역 실외 운동장에서 온열질환자 18명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 18
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_3",
+      "record_id": "2023_전북",
+      "chunk_index": 3,
+      "text": "2023년 전북 지역 실외 논밭에서 온열질환자 39명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 39
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_4",
+      "record_id": "2023_전북",
+      "chunk_index": 4,
+      "text": "2023년 전북 지역 실외 산에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_5",
+      "record_id": "2023_전북",
+      "chunk_index": 5,
+      "text": "2023년 전북 지역 실외 강가·해변에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_6",
+      "record_id": "2023_전북",
+      "chunk_index": 6,
+      "text": "2023년 전북 지역 실외 길가에서 온열질환자 17명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 17
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_7",
+      "record_id": "2023_전북",
+      "chunk_index": 7,
+      "text": "2023년 전북 지역 실외 주거지 주변에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_8",
+      "record_id": "2023_전북",
+      "chunk_index": 8,
+      "text": "2023년 전북 지역 실외 기타 실외에서 온열질환자 36명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 36
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_9",
+      "record_id": "2023_전북",
+      "chunk_index": 9,
+      "text": "2023년 전북 지역 실내 집에서 온열질환자 15명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 15
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_10",
+      "record_id": "2023_전북",
+      "chunk_index": 10,
+      "text": "2023년 전북 지역 실내 건물에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_11",
+      "record_id": "2023_전북",
+      "chunk_index": 11,
+      "text": "2023년 전북 지역 실내 실내 작업장에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_12",
+      "record_id": "2023_전북",
+      "chunk_index": 12,
+      "text": "2023년 전북 지역 실내 비닐하우스에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_전북_chunk_13",
+      "record_id": "2023_전북",
+      "chunk_index": 13,
+      "text": "2023년 전북 지역 실내 기타 실내에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전북",
+        "year": "2023",
+        "region": "전북",
+        "is_national_total": false,
+        "total": 207,
+        "outdoor_total": 170,
+        "indoor_total": 37,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_0",
+      "record_id": "2023_전남",
+      "chunk_index": 0,
+      "text": "2023년 전남 지역 온열질환자는 총 222명 발생했다. 이 중 실외에서 184명, 실내에서 38명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_1",
+      "record_id": "2023_전남",
+      "chunk_index": 1,
+      "text": "2023년 전남 지역 실외 실외 작업장에서 온열질환자 77명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 77
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_2",
+      "record_id": "2023_전남",
+      "chunk_index": 2,
+      "text": "2023년 전남 지역 실외 운동장에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_3",
+      "record_id": "2023_전남",
+      "chunk_index": 3,
+      "text": "2023년 전남 지역 실외 논밭에서 온열질환자 54명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 54
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_4",
+      "record_id": "2023_전남",
+      "chunk_index": 4,
+      "text": "2023년 전남 지역 실외 산에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_5",
+      "record_id": "2023_전남",
+      "chunk_index": 5,
+      "text": "2023년 전남 지역 실외 강가·해변에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_6",
+      "record_id": "2023_전남",
+      "chunk_index": 6,
+      "text": "2023년 전남 지역 실외 길가에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_7",
+      "record_id": "2023_전남",
+      "chunk_index": 7,
+      "text": "2023년 전남 지역 실외 주거지 주변에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_8",
+      "record_id": "2023_전남",
+      "chunk_index": 8,
+      "text": "2023년 전남 지역 실외 기타 실외에서 온열질환자 22명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 22
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_9",
+      "record_id": "2023_전남",
+      "chunk_index": 9,
+      "text": "2023년 전남 지역 실내 집에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_10",
+      "record_id": "2023_전남",
+      "chunk_index": 10,
+      "text": "2023년 전남 지역 실내 건물에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_11",
+      "record_id": "2023_전남",
+      "chunk_index": 11,
+      "text": "2023년 전남 지역 실내 실내 작업장에서 온열질환자 10명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 10
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_12",
+      "record_id": "2023_전남",
+      "chunk_index": 12,
+      "text": "2023년 전남 지역 실내 비닐하우스에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_전남_chunk_13",
+      "record_id": "2023_전남",
+      "chunk_index": 13,
+      "text": "2023년 전남 지역 실내 기타 실내에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_전남",
+        "year": "2023",
+        "region": "전남",
+        "is_national_total": false,
+        "total": 222,
+        "outdoor_total": 184,
+        "indoor_total": 38,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_0",
+      "record_id": "2023_경북",
+      "chunk_index": 0,
+      "text": "2023년 경북 지역 온열질환자는 총 255명 발생했다. 이 중 실외에서 206명, 실내에서 49명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_1",
+      "record_id": "2023_경북",
+      "chunk_index": 1,
+      "text": "2023년 경북 지역 실외 실외 작업장에서 온열질환자 65명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 65
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_2",
+      "record_id": "2023_경북",
+      "chunk_index": 2,
+      "text": "2023년 경북 지역 실외 운동장에서 온열질환자 18명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 18
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_3",
+      "record_id": "2023_경북",
+      "chunk_index": 3,
+      "text": "2023년 경북 지역 실외 논밭에서 온열질환자 58명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 58
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_4",
+      "record_id": "2023_경북",
+      "chunk_index": 4,
+      "text": "2023년 경북 지역 실외 산에서 온열질환자 15명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 15
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_5",
+      "record_id": "2023_경북",
+      "chunk_index": 5,
+      "text": "2023년 경북 지역 실외 강가·해변에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_6",
+      "record_id": "2023_경북",
+      "chunk_index": 6,
+      "text": "2023년 경북 지역 실외 길가에서 온열질환자 19명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 19
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_7",
+      "record_id": "2023_경북",
+      "chunk_index": 7,
+      "text": "2023년 경북 지역 실외 주거지 주변에서 온열질환자 12명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 12
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_8",
+      "record_id": "2023_경북",
+      "chunk_index": 8,
+      "text": "2023년 경북 지역 실외 기타 실외에서 온열질환자 15명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 15
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_9",
+      "record_id": "2023_경북",
+      "chunk_index": 9,
+      "text": "2023년 경북 지역 실내 집에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_10",
+      "record_id": "2023_경북",
+      "chunk_index": 10,
+      "text": "2023년 경북 지역 실내 건물에서 온열질환자 7명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 7
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_11",
+      "record_id": "2023_경북",
+      "chunk_index": 11,
+      "text": "2023년 경북 지역 실내 실내 작업장에서 온열질환자 20명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 20
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_12",
+      "record_id": "2023_경북",
+      "chunk_index": 12,
+      "text": "2023년 경북 지역 실내 비닐하우스에서 온열질환자 2명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 2
+      }
+    },
+    {
+      "chunk_id": "2023_경북_chunk_13",
+      "record_id": "2023_경북",
+      "chunk_index": 13,
+      "text": "2023년 경북 지역 실내 기타 실내에서 온열질환자 9명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경북",
+        "year": "2023",
+        "region": "경북",
+        "is_national_total": false,
+        "total": 255,
+        "outdoor_total": 206,
+        "indoor_total": 49,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 9
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_0",
+      "record_id": "2023_경남",
+      "chunk_index": 0,
+      "text": "2023년 경남 지역 온열질환자는 총 226명 발생했다. 이 중 실외에서 171명, 실내에서 55명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_1",
+      "record_id": "2023_경남",
+      "chunk_index": 1,
+      "text": "2023년 경남 지역 실외 실외 작업장에서 온열질환자 78명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 78
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_2",
+      "record_id": "2023_경남",
+      "chunk_index": 2,
+      "text": "2023년 경남 지역 실외 운동장에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_3",
+      "record_id": "2023_경남",
+      "chunk_index": 3,
+      "text": "2023년 경남 지역 실외 논밭에서 온열질환자 34명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 34
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_4",
+      "record_id": "2023_경남",
+      "chunk_index": 4,
+      "text": "2023년 경남 지역 실외 산에서 온열질환자 8명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 8
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_5",
+      "record_id": "2023_경남",
+      "chunk_index": 5,
+      "text": "2023년 경남 지역 실외 강가·해변에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_6",
+      "record_id": "2023_경남",
+      "chunk_index": 6,
+      "text": "2023년 경남 지역 실외 길가에서 온열질환자 23명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 23
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_7",
+      "record_id": "2023_경남",
+      "chunk_index": 7,
+      "text": "2023년 경남 지역 실외 주거지 주변에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_8",
+      "record_id": "2023_경남",
+      "chunk_index": 8,
+      "text": "2023년 경남 지역 실외 기타 실외에서 온열질환자 16명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 16
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_9",
+      "record_id": "2023_경남",
+      "chunk_index": 9,
+      "text": "2023년 경남 지역 실내 집에서 온열질환자 11명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 11
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_10",
+      "record_id": "2023_경남",
+      "chunk_index": 10,
+      "text": "2023년 경남 지역 실내 건물에서 온열질환자 6명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 6
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_11",
+      "record_id": "2023_경남",
+      "chunk_index": 11,
+      "text": "2023년 경남 지역 실내 실내 작업장에서 온열질환자 23명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 23
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_12",
+      "record_id": "2023_경남",
+      "chunk_index": 12,
+      "text": "2023년 경남 지역 실내 비닐하우스에서 온열질환자 8명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 8
+      }
+    },
+    {
+      "chunk_id": "2023_경남_chunk_13",
+      "record_id": "2023_경남",
+      "chunk_index": 13,
+      "text": "2023년 경남 지역 실내 기타 실내에서 온열질환자 7명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_경남",
+        "year": "2023",
+        "region": "경남",
+        "is_national_total": false,
+        "total": 226,
+        "outdoor_total": 171,
+        "indoor_total": 55,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 7
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_0",
+      "record_id": "2023_제주",
+      "chunk_index": 0,
+      "text": "2023년 제주 지역 온열질환자는 총 98명 발생했다. 이 중 실외에서 80명, 실내에서 18명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "total"
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_1",
+      "record_id": "2023_제주",
+      "chunk_index": 1,
+      "text": "2023년 제주 지역 실외 실외 작업장에서 온열질환자 43명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "실외 작업장",
+        "count": 43
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_2",
+      "record_id": "2023_제주",
+      "chunk_index": 2,
+      "text": "2023년 제주 지역 실외 운동장에서 온열질환자 1명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "운동장",
+        "count": 1
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_3",
+      "record_id": "2023_제주",
+      "chunk_index": 3,
+      "text": "2023년 제주 지역 실외 논밭에서 온열질환자 17명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "논밭",
+        "count": 17
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_4",
+      "record_id": "2023_제주",
+      "chunk_index": 4,
+      "text": "2023년 제주 지역 실외 산에서 온열질환자 5명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "산",
+        "count": 5
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_5",
+      "record_id": "2023_제주",
+      "chunk_index": 5,
+      "text": "2023년 제주 지역 실외 강가·해변에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "강가·해변",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_6",
+      "record_id": "2023_제주",
+      "chunk_index": 6,
+      "text": "2023년 제주 지역 실외 길가에서 온열질환자 8명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "길가",
+        "count": 8
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_7",
+      "record_id": "2023_제주",
+      "chunk_index": 7,
+      "text": "2023년 제주 지역 실외 주거지 주변에서 온열질환자 0명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "주거지 주변",
+        "count": 0
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_8",
+      "record_id": "2023_제주",
+      "chunk_index": 8,
+      "text": "2023년 제주 지역 실외 기타 실외에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "outdoor_breakdown",
+        "location_type": "outdoor",
+        "place": "기타 실외",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_9",
+      "record_id": "2023_제주",
+      "chunk_index": 9,
+      "text": "2023년 제주 지역 실내 집에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "집",
+        "count": 3
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_10",
+      "record_id": "2023_제주",
+      "chunk_index": 10,
+      "text": "2023년 제주 지역 실내 건물에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "건물",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_11",
+      "record_id": "2023_제주",
+      "chunk_index": 11,
+      "text": "2023년 제주 지역 실내 실내 작업장에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "실내 작업장",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_12",
+      "record_id": "2023_제주",
+      "chunk_index": 12,
+      "text": "2023년 제주 지역 실내 비닐하우스에서 온열질환자 4명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "비닐하우스",
+        "count": 4
+      }
+    },
+    {
+      "chunk_id": "2023_제주_chunk_13",
+      "record_id": "2023_제주",
+      "chunk_index": 13,
+      "text": "2023년 제주 지역 실내 기타 실내에서 온열질환자 3명이 발생했다.",
+      "metadata": {
+        "record_id": "2023_제주",
+        "year": "2023",
+        "region": "제주",
+        "is_national_total": false,
+        "total": 98,
+        "outdoor_total": 80,
+        "indoor_total": 18,
+        "chunk_type": "indoor_breakdown",
+        "location_type": "indoor",
+        "place": "기타 실내",
+        "count": 3
+      }
+    }
+  ]
+}

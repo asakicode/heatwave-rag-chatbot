@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 환경 변수 / 시크릿
+.env
+.env.*
+!.env.example
+*.pem
+*key.json
+
+# OS / 에디터
+.DS_Store
+
+# 테스트/빌드 산출물
+.pytest_cache/
+*.egg-info/
